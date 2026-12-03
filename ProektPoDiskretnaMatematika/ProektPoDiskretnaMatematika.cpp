@@ -1,7 +1,13 @@
-// ProektPoDiskretnaMatematika.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
-
+#include <cmath>
 #include <iostream>
+#include <list>
+#include <locale.h>
+#include <string>
+#include <Windows.h>
+#include <ctime>
+#include <cstring>
+#pragma warning(disable : 4996)
+using namespace std;
 
 int main()
 {
