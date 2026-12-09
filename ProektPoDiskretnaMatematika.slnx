@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ProektPoDiskretnaMatematika/ProektPoDiskretnaMatematika.vcxproj" />
+  <Project Path="ProektPoDiskretnaMatematika/ProektPoDiskretnaMatematika.vcxproj" Id="9f142d17-df64-477b-a3e8-c70d999e140d" />
 </Solution>

@@ -9,10 +9,10 @@
 #pragma warning(disable : 4996)
 using namespace std;
 
+
 int main()
 {
-    //safasflsa;lf;laskf;aslkf;las
-    std::cout << "Hello World!\n";
+    
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
