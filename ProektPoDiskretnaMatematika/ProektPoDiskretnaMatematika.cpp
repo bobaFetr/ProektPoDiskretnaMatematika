@@ -6,13 +6,15 @@
 #include <Windows.h>
 #include <ctime>
 #include <cstring>
+#include "Header.h"
 #pragma warning(disable : 4996)
 using namespace std;
 
 
 int main()
 {
-    
+    //Function1(6);
+    Function2(8);
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
