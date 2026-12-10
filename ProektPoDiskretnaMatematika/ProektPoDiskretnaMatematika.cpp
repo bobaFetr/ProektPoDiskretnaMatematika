@@ -14,7 +14,9 @@ using namespace std;
 int main()
 {
     //Function1(6);
-    Function2(8);
+    //Function2(8);
+    Function3(6, 6);
+    
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
