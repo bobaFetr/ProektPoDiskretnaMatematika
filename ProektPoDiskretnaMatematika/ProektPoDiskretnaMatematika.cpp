@@ -13,10 +13,11 @@ using namespace std;
 
 int main()
 {
-    //Function1(6);
+    //Function1(24);
     //Function2(8);
-    Function3(6, 6);
-    
+    //Function3(6, 12);
+    //Function5(8127);
+    Function1BuiltForTesting(31);
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
