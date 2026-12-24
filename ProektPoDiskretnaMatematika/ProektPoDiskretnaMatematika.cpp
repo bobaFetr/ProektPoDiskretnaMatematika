@@ -17,7 +17,8 @@ int main()
     //Function2(8);
     //Function3(6, 12);
     //Function5(8127);
-    Function1BuiltForTesting(31);
+    //Function1BuiltForTesting(31);
+    Function6(3, 8191);
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

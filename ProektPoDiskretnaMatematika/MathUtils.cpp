@@ -187,18 +187,28 @@ long long Function6(long long a, long long b)
     long long numberForCheck = a + 1;// for very long numbers this algorithm is not good
     long long counter = 0;
     long long res = 0;
-    for (long long i = numberForCheck; i > 1; i--)
+    //for (long long i = numberForCheck; i > 1; i--)
+    //{
+    //    //cout << i << endl;
+    //    if (numberForCheck % i == 0)
+    //    {
+    //        //cout << "numberForCheck is: " << numberForCheck << " i is: " << i << endl;
+    //        
+    //        counter++;
+    //        cout << i << endl;
+    //    }
+    //}
+    for ()
     {
-        //cout << i << endl;
-        if (numberForCheck % i == 0)
-        {
-            //cout << "numberForCheck is: " << numberForCheck << " i is: " << i << endl;
-            
-            counter++;
-            cout << i << endl;
-        }
-    }
+        // a + 1
+        //2 kolko se sudurja v rezultata ot a + 1
+        //uvelichavame stepenta s 1.
+        //povdigame 2 na stepenta
+        //izvajdame 1 i printirame normalnoto chislo i M chisloto
+        //izvajdame 1 i printirame normalnoto chislo i M chisloto
+        //dokato ne stignem do chisloto b, koeto sme zadali
 
-    cout << "The number is:" << "M" << counter << endl;
+    }
+    //cout << "The number is:" << "M" << counter << endl;
     return 0;
 }
