@@ -13,12 +13,30 @@ using namespace std;
 
 int main()
 {
-    //Function1(24);
-    //Function2(8);
+    //Function1(496);
+
+    //Function2(8589869056);
+    Function2(137438691328);
+    Function2();
     //Function3(6, 12);
+    
     //Function5(8127);
     //Function1BuiltForTesting(31);
-    Function6(3, 8191);
+    //Function6(3, 8191);
+
+
+
+
+
+
+    //за трета функция
+    /*long arr[100000];
+    long n = f3(12, 18, arr);
+
+    for (long i = 0; i < n; i++)
+    {
+        cout << arr[i] << " ";
+    }*/
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

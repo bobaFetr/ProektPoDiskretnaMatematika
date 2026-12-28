@@ -1,5 +1,6 @@
 #include "Header.h"
 #include <iostream>
+#include <algorithm>
 using namespace std;
 int Function1(int a)
 {
@@ -18,9 +19,21 @@ int Function1(int a)
     return 0;
 }
 
-int Function2(int a)
+//int Function2(int a)
+//{
+//    for (int i = a - 1; i > 0; i--)
+//    {
+//        if (a % i == 0)
+//        {
+//            cout << i << endl;
+//        }
+//    }
+//    return 0;
+//}
+
+long long  Function2(long long a)
 {
-    for (int i = a - 1; i > 0; i--)
+    for (long long i = a - 1; i > 0; i--)
     {
         if (a % i == 0)
         {
@@ -30,96 +43,21 @@ int Function2(int a)
     return 0;
 }
 
-int Function3(int a, int b)
+long f3(long a, long b, long arr[])
 {
-    int counterA = 0;
-    int counterB = 0;
-    for (int i = a-1; i > 0; i--)
+    long limit = min(a, b);
+    long c = 0;
+
+    for (long i = 1; i <= limit; i++)
     {
-        if (a % i == 0)
+        if (a % i == 0 && b % i == 0)
         {
-            counterA++;
+            arr[c] = i;
+            c++;
         }
     }
 
-    for (int i = b-1; i > 0; i--)
-    {
-        if (b % i == 0)
-        {
-            //cout << i << endl;
-            counterB++;
-        }
-    }
-    cout << counterA << endl;
-    cout << counterB << endl;
-    
-
-    int indexA = 0;
-    int indexB = 0;
-
-    int* ArrayA = new int[counterA]();//kato dinamichen masiv
-    int* ArrayB = new int [counterB];
-
-    int* Sechenie = new int[counterA + counterB];
-    //Do tuk raboti///////////////////////////////////////////////////////
-    
-
-    for (int i = a-1; i > 0; i--)
-    {
-        //cout << i << " " << ArrayA[i] << endl;
-        if (a % i == 0)
-        {
-            ArrayA[indexA] =  i;
-            indexA++;
-        }
-    }
-
-    /*for(int i = 0; i < indexA; i++)
-    {
-        cout << i << " " <<  ArrayA[i] << endl;
-    }*/
-
-    //cout << " " << endl;
-
-    for (int i = b-1; i > 0; i--)
-    {
-        if (b % i == 0)
-        {
-            ArrayB[indexB] = i;
-            indexB++;
-        }
-    }
-
-    /*for (int i = 0; i < indexB; i++)
-    {
-        cout << i << " " << ArrayB[i] << endl;
-    }*/
-
-    ////проверяваме дали масивите са множества..
-    //for (int i = 0; i <= counterA + counterB; i++) {
-    //    if (ArrayA[i] == ArrayB[i]) {//still not optimized
-    //        //return false;//broqcha se vurti(kolko povtoreniq). posle ot masiva izvajdame stojnostta na broqcha
-    //        cout << "Yes" << "ArrayA[i]=" << ArrayA[i] << " " << "ArrayB[i]=" << ArrayB[i] << endl;
-    //        Sechenie = Sechenie + ArrayA[i] + ArrayB[i];
-    //    }
-    //}
-
-    cout << " " << endl;
-    for (int i = 0; i <= indexA + indexB; i++)
-    {
-        if (ArrayA[i] == ArrayB[i])
-        {
-            cout << i << endl;
-        }
-        //cout << i << " .. "  << endl;
-    }
-
-
-    ////cikul za obedinenie
-    delete[] ArrayA;
-    delete[] ArrayB;
-    delete[] Sechenie;
-    return 0;
+    return c;
 }
 
 
@@ -198,17 +136,17 @@ long long Function6(long long a, long long b)
     //        cout << i << endl;
     //    }
     //}
-    for ()
-    {
-        // a + 1
-        //2 kolko se sudurja v rezultata ot a + 1
-        //uvelichavame stepenta s 1.
-        //povdigame 2 na stepenta
-        //izvajdame 1 i printirame normalnoto chislo i M chisloto
-        //izvajdame 1 i printirame normalnoto chislo i M chisloto
-        //dokato ne stignem do chisloto b, koeto sme zadali
+    //for ()
+    //{
+    //    // a + 1
+    //    //2 kolko se sudurja v rezultata ot a + 1
+    //    //uvelichavame stepenta s 1.
+    //    //povdigame 2 na stepenta
+    //    //izvajdame 1 i printirame normalnoto chislo i M chisloto
+    //    //izvajdame 1 i printirame normalnoto chislo i M chisloto
+    //    //dokato ne stignem do chisloto b, koeto sme zadali
 
-    }
+    //}
     //cout << "The number is:" << "M" << counter << endl;
     return 0;
 }
