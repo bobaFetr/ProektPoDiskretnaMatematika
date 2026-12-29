@@ -64,7 +64,20 @@ long long f3(long  long a, long long b, long long arr[])
     return c;
 }//Работи, но не са тествани всички сценарии
 
-
+void f4(int a, int b)
+{
+    int c = min(a, b);
+    int arr[100000];
+    int c = 1;
+    for (int i = 0;i < c;i++)
+    {
+        if (a % i == 0 && b % i == 0 && pr[i])
+        {
+            arr[c] = i;
+            c++;
+        }
+    }
+}
 
 
 int Function5(int a)
