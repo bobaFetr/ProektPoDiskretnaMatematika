@@ -14,10 +14,16 @@ using namespace std;
 int main()
 {
     //Function1(496);
-
-    //Function2(8589869056);
-    Function2(137438691328);
-    Function2();
+    //Function1(8128);
+    //Function1(33550336);
+    //Function1(8589869056);
+    //Function1(137438691328);
+              
+    //Function2(33550336);
+    //Function2(8589869056); //13-14 sec
+    //Function2(137438691328); //3 min and 42 sec
+    //Function2(2305843008139952128);
+    
     //Function3(6, 12);
     
     //Function5(8127);
@@ -30,13 +36,13 @@ int main()
 
 
     //за трета функция
-    /*long arr[100000];
-    long n = f3(12, 18, arr);
-
-    for (long i = 0; i < n; i++)
+    long long arr[100000];
+    long long n = f3(8589869056, 2305843008139952128, arr);
+    //long long n = f3(2305843008139952128, 2305843008139952128, arr);
+    for (long long i = 0; i < n; i++)
     {
         cout << arr[i] << " ";
-    }*/
+    }
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

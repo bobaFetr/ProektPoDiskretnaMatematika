@@ -2,12 +2,28 @@
 #include <iostream>
 #include <algorithm>
 using namespace std;
-int Function1(int a)
+//int Function1(int a)
+//{
+//    /*int n = 0;
+//    cin >> n;*/
+//    int sum = 0;
+//    for (int i = a - 1; i > 0; i--)
+//    {
+//        if (a % i == 0)
+//        {
+//            cout << i << endl;
+//            sum = sum + i;
+//        }
+//    }
+//    cout << "The sum is " << sum << endl;
+//    return 0;
+//}
+
+
+long long Function1(long long a)
 {
-    /*int n = 0;
-    cin >> n;*/
-    int sum = 0;
-    for (int i = a - 1; i > 0; i--)
+    long long sum = 0;
+    for (long long i = a - 1; i > 0; i--)
     {
         if (a % i == 0)
         {
@@ -17,19 +33,7 @@ int Function1(int a)
     }
     cout << "The sum is " << sum << endl;
     return 0;
-}
-
-//int Function2(int a)
-//{
-//    for (int i = a - 1; i > 0; i--)
-//    {
-//        if (a % i == 0)
-//        {
-//            cout << i << endl;
-//        }
-//    }
-//    return 0;
-//}
+}// raboti, no e baven... s chisloto 2 305 843 008 139 952 128 e smurt...
 
 long long  Function2(long long a)
 {
@@ -41,14 +45,14 @@ long long  Function2(long long a)
         }
     }
     return 0;
-}
+}// raboti, no e baven... s chisloto 2 305 843 008 139 952 128 e smurt...
 
-long f3(long a, long b, long arr[])
+long long f3(long  long a, long long b, long long arr[])
 {
-    long limit = min(a, b);
-    long c = 0;
+    long long limit = min(a, b);
+    long long c = 0;
 
-    for (long i = 1; i <= limit; i++)
+    for (long long i = 1; i <= limit; i++)
     {
         if (a % i == 0 && b % i == 0)
         {
@@ -58,7 +62,7 @@ long f3(long a, long b, long arr[])
     }
 
     return c;
-}
+}//Работи, но не са тествани всички сценарии
 
 
 
