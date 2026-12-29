@@ -4,12 +4,11 @@ long long Function1(long long a);
 
 long long Function2(long long a);
 
-//int Function3(int a, int b);
 long long f3(long  long a, long long b, long long arr[]);
 
-int Function4(int a, int b);
+long long f4(long  long a, long long b, long long arr[]);
 
-int Function5(int a);
+long long Function5(long long a);
 
 int Test();
 

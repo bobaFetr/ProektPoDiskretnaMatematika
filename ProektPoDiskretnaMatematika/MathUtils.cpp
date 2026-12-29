@@ -2,23 +2,6 @@
 #include <iostream>
 #include <algorithm>
 using namespace std;
-//int Function1(int a)
-//{
-//    /*int n = 0;
-//    cin >> n;*/
-//    int sum = 0;
-//    for (int i = a - 1; i > 0; i--)
-//    {
-//        if (a % i == 0)
-//        {
-//            cout << i << endl;
-//            sum = sum + i;
-//        }
-//    }
-//    cout << "The sum is " << sum << endl;
-//    return 0;
-//}
-
 
 long long Function1(long long a)
 {
@@ -64,26 +47,40 @@ long long f3(long  long a, long long b, long long arr[])
     return c;
 }//Работи, но не са тествани всички сценарии
 
-void f4(int a, int b)
+bool pr(long long a)
 {
-    int c = min(a, b);
-    int arr[100000];
-    int c = 1;
-    for (int i = 0;i < c;i++)
+    bool b = true;
+    for (long long i = 2;i < a;i++)
     {
-        if (a % i == 0 && b % i == 0 && pr[i])
+        if (a % i == 0)
+        {
+            b = false;
+            break;
+        }
+    }
+    return b;
+}
+
+long long f4(long  long a, long long b, long long arr[])
+{
+    long long limit = min(a, b);
+    long long c = 0;
+    for (long long i = 2;i <= limit;i++)
+    {
+        if (a % i == 0 && b % i == 0 && pr(i))
         {
             arr[c] = i;
             c++;
         }
     }
-}
+    return c;
+}//this algorithm works
 
 
-int Function5(int a)
+long long Function5(long long a)
 {
-    int sum = 0;
-    for (int i = a - 1; i > 0; i--)
+    long long sum = 0;
+    for (long long i = a - 1; i > 0; i--)
     {
         //cout << "1. " << i << endl;
         if (a % i == 0)
@@ -97,13 +94,15 @@ int Function5(int a)
     if (a == sum)
     {
         //cout << sum << endl;
-        cout << "The number is perfetc" << endl;
+        cout << "The number " << a << " is perfetc" << endl;
+        cout << sum;
         return 0;
     }
     else
     {
         //cout << sum << endl;
-        cout << "The number is not perfect" << endl;
+        cout << "The number " << a << " is not perfect" << endl;
+        cout << sum;
         return 0;
     }
 }

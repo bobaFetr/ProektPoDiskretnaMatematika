@@ -26,7 +26,12 @@ int main()
     
     //Function3(6, 12);
     
-    //Function5(8127);
+    //Function5(497);
+    //Function5(8128);
+    //Function5(33550336);
+    //Function5(8589869056);
+    Function5(137438691328);
+    //Function5();
     //Function1BuiltForTesting(31);
     //Function6(3, 8191);
 
@@ -36,13 +41,26 @@ int main()
 
 
     //за трета функция
-    long long arr[100000];
-    long long n = f3(8589869056, 2305843008139952128, arr);
-    //long long n = f3(2305843008139952128, 2305843008139952128, arr);
+
+    //long long arr[100000];
+
+    //long long n = f3(8589869056, 2305843008139952128, arr);
+
+
+    ////long long n = f3(2305843008139952128, 2305843008139952128, arr);
+    //for (long long i = 0; i < n; i++)
+    //{
+    //    cout << arr[i] << " ";
+    //}
+
+    // за четвърта функция
+
+    /*long long n = f4(496, 137438691328, arr);
+
     for (long long i = 0; i < n; i++)
     {
         cout << arr[i] << " ";
-    }
+    }*/
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
