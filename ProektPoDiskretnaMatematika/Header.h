@@ -25,6 +25,6 @@ long long IfANUmberISMresen(long long input);
 long long Function6(long long a, long long b);
 
 long long function7(long long a);
-int function8();
-int function9();
+long long function8(long long a);
+long long function9(long long a);
 int function10();

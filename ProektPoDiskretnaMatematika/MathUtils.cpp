@@ -172,5 +172,16 @@ long long Function6(long long a, long long b)
 
 long long function7(long long a)
 {
+    //Почти, като функция 6 само, въвеждаме число н(Например 5) и функцията трябва да върне първите 5 
+    //мерсенови числа
+}
 
+long long function8(long long a)
+{
+    //Функция 7 само, че проверяваме дали числата са прости
+}
+
+long long function9(long long a)
+{
+    //funkciq 8 samo deto tuk zapazvame purvite n na broj prosti mersenovi chisla v masiv(dinamichen masiv)
 }
