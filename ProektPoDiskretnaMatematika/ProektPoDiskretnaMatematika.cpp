@@ -30,9 +30,18 @@ int main()
     //Function5(8128);
     //Function5(33550336);
     //Function5(8589869056);
-    Function5(137438691328);
+    //Function5(137438691328);
     //Function5();
-    //Function1BuiltForTesting(31);
+    
+    //Function1BuiltForTesting(2305843008139952128);
+
+    //IfANUmberISMresen(127);
+    IfANUmberISMresen(8191);
+
+    /*IfANUmberISMresen(131071);
+    IfANUmberISMresen(524287);
+    IfANUmberISMresen(147483647);
+    IfANUmberISMresen(2305843009213693951);*/
     //Function6(3, 8191);
 
 

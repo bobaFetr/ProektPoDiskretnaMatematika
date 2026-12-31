@@ -105,7 +105,7 @@ long long Function5(long long a)
         cout << sum;
         return 0;
     }
-}
+}//this algorithm works
 
 
 
@@ -136,33 +136,41 @@ long long Function1BuiltForTesting(long long a) {//FOR NUMBER BIGGER THAN 2 147 
     return 0;
 }
 
+long long IfANUmberISMresen(long long input)
+{
+    long long numberForCheck = input + 1;// for very long numbers this algorithm is not good
+    long long counter = 0;
+    long long res = 0;
+    long long i = numberForCheck;
+    while (i != 0 && numberForCheck % 2 == 0)
+    {
+        
+        res = numberForCheck / 2;
+        //cout << i << endl;
+        counter++;
+        numberForCheck = res;
+        i--;
+        cout << counter << " " << numberForCheck << " ......" << endl;
+    }
+
+    cout << "The number is:" << "M" << counter << endl;
+    return 0;
+}//this works
+
 long long Function6(long long a, long long b)
 {
+    //1. Проверяваме дали а е мерсеново число. Ако не е трябва да получим първото мерсеново число след въведенето
+    //2. Започваме да увеличаваме степента
+    //3. След всяко увеличаване на степента  изваждаме от резултата 1  и печатаме съответното Мерсеново число.
+    //4. Всеки път трябва да проверяваме дали всяко ново Мерсеново число е границата на диапазона.
+    //Ако бъде открито то се отпечатва и програмата приключва
     long long numberForCheck = a + 1;// for very long numbers this algorithm is not good
     long long counter = 0;
     long long res = 0;
-    //for (long long i = numberForCheck; i > 1; i--)
-    //{
-    //    //cout << i << endl;
-    //    if (numberForCheck % i == 0)
-    //    {
-    //        //cout << "numberForCheck is: " << numberForCheck << " i is: " << i << endl;
-    //        
-    //        counter++;
-    //        cout << i << endl;
-    //    }
-    //}
-    //for ()
-    //{
-    //    // a + 1
-    //    //2 kolko se sudurja v rezultata ot a + 1
-    //    //uvelichavame stepenta s 1.
-    //    //povdigame 2 na stepenta
-    //    //izvajdame 1 i printirame normalnoto chislo i M chisloto
-    //    //izvajdame 1 i printirame normalnoto chislo i M chisloto
-    //    //dokato ne stignem do chisloto b, koeto sme zadali
-
-    //}
-    //cout << "The number is:" << "M" << counter << endl;
     return 0;
+}
+
+long long function7(long long a)
+{
+
 }

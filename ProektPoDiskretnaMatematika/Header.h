@@ -14,5 +14,17 @@ int Test();
 
 //Мерсенови числа
 long long Function1BuiltForTesting(long long a);
-
+///
+long long IfANUmberISMresen(long long input);
+/// <summary>
+/// /
+/// </summary>
+/// <param name="a"></param>
+/// <param name="b"></param>
+/// <returns></returns>
 long long Function6(long long a, long long b);
+
+long long function7(long long a);
+int function8();
+int function9();
+int function10();
